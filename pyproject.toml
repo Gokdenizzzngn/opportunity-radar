@@ -1,0 +1,10 @@
+[project]
+name = "opportunity-radar"
+version = "0.1.0"
+description = "Daily remote-job radar: filter postings and have Claude score fit and draft a pitch."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
