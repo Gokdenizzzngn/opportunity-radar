@@ -1,0 +1,30 @@
+# Candidate profile — edit this to change what the radar looks for.
+name: Gökdeniz Zengin
+summary: >
+  Junior computer engineer. Builds Java backend applications (OOP, JUnit) and
+  Python data/ML projects; currently learning Spring Boot, PostgreSQL, Docker
+  and building LLM-powered automation with the Claude API.
+skills: [Java, OOP, JUnit, Python, pandas, NumPy, scikit-learn, TensorFlow, Streamlit, SQL, Git]
+learning: [Spring Boot, REST APIs, PostgreSQL, Docker, Claude API, LLM integration]
+projects:
+  - "Moodify: content-based music recommender (KNN, cosine similarity), deployed on Streamlit"
+  - "banking-core: Java banking domain with OOP design and JUnit tests"
+  - "Java e-commerce product/cart/stock management (BigDecimal, service layer)"
+  - "Age & gender detection with deep learning (CNN)"
+  - "CLTV customer segmentation and prediction (UK online retail data)"
+  - "Opportunity Radar: Python job-matching automation using Claude structured outputs"
+preferences: >
+  Remote, open to junior / entry-level / internship full-time roles and to
+  short freelance contracts (automation, Python scripting, data, Java backend).
+  Based in Turkey (UTC+3).
+
+sources: [remoteok, remotive, weworkremotely]
+
+# Keyword prefilter (cheap, runs before Claude). Title hits count 3, body hits 1.
+keywords: [java, spring, python, backend, back-end, junior, entry, intern, graduate,
+           data, machine learning, automation, ai, llm, api, sql, django, fastapi]
+exclude_keywords: [senior, staff, principal, lead, head of, director, manager, sr, architect, usa]
+min_keyword_score: 3
+
+# Postings restricted to these regions are dropped.
+blocked_locations: [us only, usa only, u.s. only, united states, north america, canada only, americas only]
